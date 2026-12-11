@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d19">
+  <title>PLUSH PEPE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">ТВІЙ МАЛЕНЬКИЙ ДРУГ</div>
+        <h1>PLUSH <span>PEPE</span></h1>
+      </div>
+      <div class="wallet"><span>🪙</span><b id="coins">100</b></div>
+    </header>
+
+    <section class="pet-card">
+      <div class="pet-topline">
+        <span class="level" id="level">РІВЕНЬ 1</span>
+        <span class="status"><i></i> З ТОБОЮ</span>
+      </div>
+      <div class="pet-stage">
+        <div class="glow"></div>
+        <div class="pet" aria-label="Плюшевий жабеня Пепе">🐸</div>
+        <div class="pet-name" id="petName">Пепе</div>
+        <div class="pet-message" id="message">Привіт! Я так радий тебе бачити 💜</div>
+      </div>
+      <div class="xp-row"><span>ДОСВІД</span><span id="xpText">0 / 100 XP</span></div>
+      <div class="xp-track"><div id="xpBar"></div></div>
+    </section>
+
+    <section class="stats">
+      <div class="section-heading"><h2>Стан Пепе</h2><span>ОНОВЛЮЄТЬСЯ</span></div>
+      <div class="stat">
+        <div class="stat-label"><span>🍎 Ситість</span><b id="hungerValue">85%</b></div>
+        <div class="bar"><div id="hungerBar" class="fill pink"></div></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label"><span>😊 Настрій</span><b id="moodValue">90%</b></div>
+        <div class="bar"><div id="moodBar" class="fill purple"></div></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label"><span>⚡ Енергія</span><b id="energyValue">80%</b></div>
+        <div class="bar"><div id="energyBar" class="fill blue"></div></div>
+      </div>
+    </section>
+
+    <section class="actions">
+      <div class="section-heading"><h2>Догляд</h2><span>ПОДБАЙ ПРО ДРУГА</span></div>
+      <div class="action-grid">
+        <button class="action-btn" data-action="feed"><span>🍎</span><b>Годувати</b><small>−10 🪙</small></button>
+        <button class="action-btn" data-action="play"><span>🎾</span><b>Грати</b><small>+ настрій</small></button>
+        <button class="action-btn" data-action="sleep"><span>🌙</span><b>Відпочити</b><small>+ енергія</small></button>
+        <button class="action-btn" data-action="clean"><span>🫧</span><b>Помити</b><small>Безкоштовно</small></button>
+      </div>
+    </section>
+
+    <section class="daily">
+      <div><div class="eyebrow">ЩОДЕННИЙ БОНУС</div><h2>Подарунок для тебе</h2><p>Заходь щодня та отримуй монети.</p></div>
+      <button id="dailyBtn" class="claim-btn">Забрати<br>+25 🪙</button>
+    </section>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active"><span>🐸</span>Пепе</button>
+      <button class="nav-item" id="shopNav"><span>🛍️</span>Магазин</button>
+      <button class="nav-item" id="profileNav"><span>👤</span>Профіль</button>
+    </nav>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
